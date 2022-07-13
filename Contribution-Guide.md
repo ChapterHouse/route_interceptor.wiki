@@ -30,15 +30,6 @@ Thanks!!
 * Open a [pull request][7].
 * The pull request will be reviewed by the community and merged by the project committers.
 
-## License
-
-The gem is available as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).
-
-## Code of Conduct
-
-Everyone interacting in the RouteInterceptor project's codebases, issue trackers, chat rooms and mailing lists is expected to
-follow the [code of conduct][9].
-
 [1]: https://github.com/ChapterHouse/route_interceptor/issues
 [2]: http://gun.io/blog/how-to-github-fork-branch-and-pull-request
 [3]: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
